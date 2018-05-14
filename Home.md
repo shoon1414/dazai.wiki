@@ -32,7 +32,7 @@
 | admission_year | 入学年度 |  | 整数値4桁 | CU |  |
 | subject_id | 学科ID |  | 学科テーブルに存在するID | CU |  |
 | number | 学籍番号 |  | x00-0000 の形 | CU | |
-| email | メールアドレス |  | 末尾が@.*\\.u-gakugei\\.ac\\.jp | CU | 学芸大学で配布されたoutlookのメールアドレス |
+| email | メールアドレス |  | 末尾が@.*u-gakugei\\.ac\\.jp | CU | 学芸大学で配布されたoutlookのメールアドレス |
 | password | パスワード |  | 半角英数字8文字以上16文字以内 | CU |  |
 | password_confirmation | パスワード確認 |  | --- | CU | パスワード確認 |
 
