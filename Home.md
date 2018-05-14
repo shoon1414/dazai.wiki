@@ -28,12 +28,13 @@
 
 | 名前（英語） | 説明 | フロント制約 | DB制約 | CRUD | 備考 |
 | :-: | :-: | :-: | :-: | :-: | :-: |
-| name |  |  |  |  |  |
-| admission_year |  |  |  |  |  |
-| subject |  |  |  |  |  |
-| number |  |  |  |  |  |
-| email |  |  |  |  |  |
-| password |  |  |  |  |  |
+| name | 名前 |  |  |  |  |
+| admission_year | 入学年度 |  |  |  |  |
+| subject_id | 学科ID |  |  |  |  |
+| number | 学籍番号 |  |  |  |  |
+| email | メールアドレス |  |  |  | 学芸大学で配布されたoutlookのメールアドレス |
+| password | パスワード |  |  |  |  |
+| password_confirmation | パスワード確認 |  |  |  |  |
 
 
 # 機能要件
